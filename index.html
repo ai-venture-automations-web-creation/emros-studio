@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Emros Studio — A boutique beauty studio in Belleville, NJ. Expert makeup, lash extensions, brow shaping, and facial treatments. Book your appointment today." />
+  <meta name="keywords" content="beauty salon Belleville NJ, makeup artist Belleville, lash extensions NJ, bridal makeup New Jersey, boutique beauty studio, brow shaping Belleville" />
+  <meta name="author" content="Emros Studio" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Emros Studio | Boutique Beauty Studio — Belleville, NJ" />
+  <meta property="og:description" content="Artistry meets intimacy. Emros Studio is Belleville's newest boutique beauty destination — offering makeup, lash extensions, brow shaping, and more." />
+  <meta property="og:url" content="https://emrosstudio.com" />
+  <meta property="og:image" content="images/hero-1.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Emros Studio | Boutique Beauty Studio — Belleville, NJ" />
+  <meta name="twitter:description" content="Artistry meets intimacy. Belleville's newest boutique beauty destination." />
+  <meta name="geo.region" content="US-NJ" />
+  <meta name="geo.placename" content="Belleville" />
+  <meta name="geo.position" content="40.7960965;-74.1501694" />
+  <link rel="canonical" href="https://emrosstudio.com" />
+  <title>Emros Studio | Boutique Beauty Studio — Belleville, NJ</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Schema.org Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BeautySalon",
+    "name": "Emros Studio",
+    "description": "Boutique beauty studio in Belleville, NJ offering makeup application, bridal makeup, lash extensions, brow shaping, facial treatments, and special event glam services.",
+    "url": "https://emrosstudio.com",
+    "telephone": "+13476644742",
+    "priceRange": "$$",
+    "openingHours": "By Appointment Only",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "258 Washington Ave",
+      "addressLocality": "Belleville",
+      "addressRegion": "NJ",
+      "postalCode": "07109",
+      "addressCountry": "US"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 40.7960965,
+      "longitude": -74.1501694
+    },
+    "image": "images/hero-1.jpg",
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": "Beauty Services",
+      "itemListElement": [
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Makeup Application",
+            "description": "Professional full-face makeup application tailored to your style."
+          },
+          "price": "75",
+          "priceCurrency": "USD"
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Bridal Makeup",
+            "description": "Luminous, lasting bridal looks for your most important day."
+          },
+          "price": "150",
+          "priceCurrency": "USD"
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Lash Extensions",
+            "description": "Custom lash extensions for volume, length, and drama."
+          },
+          "price": "85",
+          "priceCurrency": "USD"
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Brow Shaping",
+            "description": "Sculpted, defined brows that frame your face beautifully."
+          },
+          "price": "25",
+          "priceCurrency": "USD"
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Facial Treatment",
+            "description": "Skin-reviving facials customized to your skin's needs."
+          },
+          "price": "60",
+          "priceCurrency": "USD"
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Special Event Glam",
+            "description": "Full-glam looks for galas, parties, and milestone moments."
+          },
+          "price": "120",
+          "priceCurrency": "USD"
+        }
+      ]
+    }
+  }
+  </script>
+</head>
+<body>
+
+  <!-- ========== HEADER ========== -->
+  <header class="site-header" id="site-header">
+    <div class="header-inner container">
+      <a href="#" class="logo" aria-label="Emros Studio Home">
+        <span class="logo-script">Emros</span>
+        <span class="logo-word">Studio</span>
+      </a>
+      <nav class="nav-desktop" aria-label="Primary navigation">
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+        <a href="tel:+13476644742" class="nav-cta">Book Now</a>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Open mobile menu" aria-expanded="false" aria-controls="mobile-menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobile-menu" role="dialog" aria-label="Mobile navigation" aria-hidden="true">
+      <nav aria-label="Mobile navigation links">
+        <a href="#services" class="mobile-link">Services</a>
+        <a href="#about" class="mobile-link">About</a>
+        <a href="#gallery" class="mobile-link">Gallery</a>
+        <a href="#contact" class="mobile-link">Contact</a>
+        <a href="tel:+13476644742" class="mobile-link mobile-link--cta">Book Now</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ========== HERO ========== -->
+    <section class="hero" id="hero">
+      <div class="hero-media">
+        <img
+          src="images/hero-1.jpg"
+          alt="Elegant makeup artist at work in a boutique studio"
+          class="hero-bg-img"
+          fetchpriority="high"
+        />
+        <div class="hero-overlay"></div>
+      </div>
+      <div class="hero-content container">
+        <div class="hero-badge fade-up">New &amp; Fresh in Belleville</div>
+        <h1 class="hero-title fade-up delay-1">
+          Where Artistry<br />
+          <em>Meets Intimacy</em>
+        </h1>
+        <p class="hero-sub fade-up delay-2">
+          A boutique beauty studio tucked into the heart of Belleville, NJ — crafted for those who believe beauty is personal, intentional, and entirely yours.
+        </p>
+        <div class="hero-actions fade-up delay-3">
+          <a href="sms:+13476644742" class="btn btn-primary">Book an Appointment</a>
+          <a href="tel:+13476644742" class="btn btn-outline">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.5 3.38a2 2 0 0 1 1.48-2.18h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.69 2.81a2 2 0 0 1-.45 2.11L7.06 9.38a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.33 1.85.56 2.81.69A2 2 0 0 1 22 16.92z"/></svg>
+            Call Us
+          </a>
+        </div>
+        <p class="hero-appt-note fade-up delay-4">By appointment only &nbsp;&bull;&nbsp; 258 Washington Ave, Belleville, NJ</p>
+      </div>
+      <div class="hero-scroll-cue" aria-hidden="true">
+        <div class="scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- ========== NEW STUDIO BANNER ========== -->
+    <section class="fresh-banner">
+      <div class="container fresh-banner-inner">
+        <div class="fresh-item reveal">
+          <span class="fresh-icon" aria-hidden="true">&#10022;</span>
+          <span>Brand New Studio</span>
+        </div>
+        <div class="fresh-item reveal delay-1">
+          <span class="fresh-icon" aria-hidden="true">&#10022;</span>
+          <span>Intimate Atmosphere</span>
+        </div>
+        <div class="fresh-item reveal delay-2">
+          <span class="fresh-icon" aria-hidden="true">&#10022;</span>
+          <span>Personalized Service</span>
+        </div>
+        <div class="fresh-item reveal delay-3">
+          <span class="fresh-icon" aria-hidden="true">&#10022;</span>
+          <span>Be Among the First</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== SERVICES ========== -->
+    <section class="services section" id="services">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">What We Offer</span>
+          <h2 class="section-title">Services &amp; Pricing</h2>
+          <p class="section-sub">Each service is a one-on-one experience — unhurried, attentive, and designed around you.</p>
+        </div>
+        <div class="services-grid">
+
+          <article class="service-card reveal">
+            <div class="service-card-img">
+              <img
+                src="images/hero-2.jpg"
+                alt="Makeup application service"
+                loading="lazy"
+              />
+            </div>
+            <div class="service-card-body">
+              <h3 class="service-name">Makeup Application</h3>
+              <p class="service-desc">A full-face look crafted to complement your features, skin tone, and the occasion — from everyday glam to elevated editorial.</p>
+              <div class="service-footer">
+                <span class="service-price">$75</span>
+                <a href="sms:+13476644742" class="service-book">Book</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="service-card reveal delay-1">
+            <div class="service-card-img">
+              <img
+                src="images/gallery-1.jpg"
+                alt="Bridal makeup service"
+                loading="lazy"
+              />
+            </div>
+            <div class="service-card-body">
+              <h3 class="service-name">Bridal Makeup</h3>
+              <p class="service-desc">Your wedding day deserves perfection. We create luminous, long-lasting bridal looks that photograph beautifully from every angle.</p>
+              <div class="service-footer">
+                <span class="service-price">$150</span>
+                <a href="sms:+13476644742" class="service-book">Book</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="service-card reveal delay-2">
+            <div class="service-card-img">
+              <img
+                src="images/gallery-2.jpg"
+                alt="Lash extensions service"
+                loading="lazy"
+              />
+            </div>
+            <div class="service-card-body">
+              <h3 class="service-name">Lash Extensions</h3>
+              <p class="service-desc">Custom-mapped extensions for your natural lash line — choose from natural flutter to full drama, all applied with surgical precision.</p>
+              <div class="service-footer">
+                <span class="service-price">$85</span>
+                <a href="sms:+13476644742" class="service-book">Book</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-card-img">
+              <img
+                src="images/gallery-3.jpg"
+                alt="Brow shaping service"
+                loading="lazy"
+              />
+            </div>
+            <div class="service-card-body">
+              <h3 class="service-name">Brow Shaping</h3>
+              <p class="service-desc">Your brows are the frame of your face. We sculpt, define, and perfect them to enhance your natural architecture.</p>
+              <div class="service-footer">
+                <span class="service-price">$25</span>
+                <a href="sms:+13476644742" class="service-book">Book</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="service-card reveal delay-1">
+            <div class="service-card-img">
+              <img
+                src="images/gallery-4.jpg"
+                alt="Facial treatment service"
+                loading="lazy"
+              />
+            </div>
+            <div class="service-card-body">
+              <h3 class="service-name">Facial Treatment</h3>
+              <p class="service-desc">Skin-reviving facials that cleanse, hydrate, and restore radiance. Fully customized to your skin type and concerns.</p>
+              <div class="service-footer">
+                <span class="service-price">$60</span>
+                <a href="sms:+13476644742" class="service-book">Book</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="service-card reveal delay-2">
+            <div class="service-card-img">
+              <img
+                src="images/gallery-5.jpg"
+                alt="Special event glam service"
+                loading="lazy"
+              />
+            </div>
+            <div class="service-card-body">
+              <h3 class="service-name">Special Event Glam</h3>
+              <p class="service-desc">Galas, photoshoots, milestone parties — we build bold, expressive looks that turn moments into memories.</p>
+              <div class="service-footer">
+                <span class="service-price">$120</span>
+                <a href="sms:+13476644742" class="service-book">Book</a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== ABOUT ========== -->
+    <section class="about section" id="about">
+      <div class="container about-inner">
+        <div class="about-visual reveal">
+          <div class="about-img-stack">
+            <img
+              src="images/about-6.jpg"
+              alt="Emros Studio interior — intimate boutique beauty space"
+              loading="lazy"
+              class="about-img-main"
+            />
+            <div class="about-img-accent">
+              <img
+                src="images/about-7.jpg"
+                alt="Beauty tools and cosmetics at Emros Studio"
+                loading="lazy"
+              />
+            </div>
+            <div class="about-floater">
+              <span class="about-floater-text">New in Belleville</span>
+              <span class="about-floater-sub">Est. 2026</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-text reveal delay-1">
+          <span class="section-tag">Our Story</span>
+          <h2 class="section-title">Beauty Should Feel<br /><em>Personal</em></h2>
+          <p class="about-p">Emros Studio was born from a simple belief: that every person deserves beauty services that feel intentional, unhurried, and truly theirs. Located in the heart of Belleville, our boutique studio is designed to be your private sanctuary.</p>
+          <p class="about-p">We are freshly opened and proud to bring an elevated, intimate beauty experience to this community. Here, you are not a number on a schedule — you are the entire appointment. From the first brush stroke to the final look, everything we do is for you.</p>
+          <ul class="about-list">
+            <li>
+              <div class="about-list-icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              </div>
+              One-on-one attention for every appointment
+            </li>
+            <li>
+              <div class="about-list-icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              </div>
+              Premium products tailored to your skin
+            </li>
+            <li>
+              <div class="about-list-icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              </div>
+              Intimate studio setting — never rushed
+            </li>
+            <li>
+              <div class="about-list-icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              </div>
+              Serving Belleville and surrounding NJ communities
+            </li>
+          </ul>
+          <a href="sms:+13476644742" class="btn btn-primary">Reserve Your Spot</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== FIRST REVIEW CTA ========== -->
+    <section class="first-review section">
+      <div class="container first-review-inner reveal">
+        <div class="first-review-text">
+          <h2>Be Our Very First Voice</h2>
+          <p>Emros Studio is brand new, and our story is still being written — by our first clients. Visit us, experience the difference, and share your story with the world.</p>
+        </div>
+        <div class="first-review-actions">
+          <a href="sms:+13476644742" class="btn btn-primary">Book Your First Visit</a>
+          <a href="https://g.page/r/emros-studio/review" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">Leave a Google Review</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== GALLERY ========== -->
+    <section class="gallery section" id="gallery">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Our Work</span>
+          <h2 class="section-title">The Studio in Focus</h2>
+          <p class="section-sub">A glimpse into the artistry, atmosphere, and attention to detail that defines every Emros Studio experience.</p>
+        </div>
+        <div class="gallery-grid">
+          <div class="gallery-item gallery-item--tall reveal">
+            <img
+              src="images/hero-3.jpg"
+              alt="Professional beauty studio setup"
+              loading="lazy"
+            />
+            <div class="gallery-item-overlay">
+              <span>Studio Artistry</span>
+            </div>
+          </div>
+          <div class="gallery-item reveal delay-1">
+            <img
+              src="images/gallery-8.jpg"
+              alt="Elegant makeup look"
+              loading="lazy"
+            />
+            <div class="gallery-item-overlay">
+              <span>Everyday Glam</span>
+            </div>
+          </div>
+          <div class="gallery-item reveal delay-2">
+            <img
+              src="images/gallery-9.jpg"
+              alt="Lash extensions close-up"
+              loading="lazy"
+            />
+            <div class="gallery-item-overlay">
+              <span>Lash Perfection</span>
+            </div>
+          </div>
+          <div class="gallery-item reveal delay-1">
+            <img
+              src="images/gallery-10.jpg"
+              alt="Makeup artist applying product"
+              loading="lazy"
+            />
+            <div class="gallery-item-overlay">
+              <span>The Craft</span>
+            </div>
+          </div>
+          <div class="gallery-item reveal delay-2">
+            <img
+              src="images/gallery-11.jpg"
+              alt="Skincare and facial treatment"
+              loading="lazy"
+            />
+            <div class="gallery-item-overlay">
+              <span>Skin Revival</span>
+            </div>
+          </div>
+          <div class="gallery-item gallery-item--wide reveal delay-3">
+            <img
+              src="images/gallery-12.jpg"
+              alt="Bridal makeup preparation"
+              loading="lazy"
+            />
+            <div class="gallery-item-overlay">
+              <span>Bridal Moments</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CONTACT ========== -->
+    <section class="contact section" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Find Us</span>
+          <h2 class="section-title">Visit the Studio</h2>
+          <p class="section-sub">Located in Belleville, NJ — by appointment only. Reach out and let's create something beautiful together.</p>
+        </div>
+        <div class="contact-inner">
+          <div class="contact-info reveal">
+            <div class="contact-card">
+              <div class="contact-item">
+                <div class="contact-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                </div>
+                <div class="contact-item-text">
+                  <strong>Address</strong>
+                  <span>258 Washington Ave<br />Belleville, NJ 07109</span>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="contact-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.5 3.38a2 2 0 0 1 1.48-2.18h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.69 2.81a2 2 0 0 1-.45 2.11L7.06 9.38a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.33 1.85.56 2.81.69A2 2 0 0 1 22 16.92z"/></svg>
+                </div>
+                <div class="contact-item-text">
+                  <strong>Phone</strong>
+                  <a href="tel:+13476644742">+1 (347) 664-4742</a>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="contact-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                </div>
+                <div class="contact-item-text">
+                  <strong>Hours</strong>
+                  <span>By Appointment Only</span>
+                </div>
+              </div>
+            </div>
+            <div class="contact-actions">
+              <a href="sms:+13476644742" class="btn btn-primary btn--full">Text to Book</a>
+              <a href="tel:+13476644742" class="btn btn-outline btn--full">Call +1 (347) 664-4742</a>
+            </div>
+          </div>
+          <div class="contact-map reveal delay-2">
+            <iframe
+              title="Emros Studio location map"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3021.1234567890!2d-74.1501694!3d40.7960965!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2s258+Washington+Ave%2C+Belleville%2C+NJ+07109!5e0!3m2!1sen!2sus!4v1680000000000!5m2!1sen!2sus"
+              width="100%"
+              height="100%"
+              style="border:0;"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#" class="logo footer-logo" aria-label="Emros Studio">
+          <span class="logo-script">Emros</span>
+          <span class="logo-word">Studio</span>
+        </a>
+        <p class="footer-tagline">Artistry. Intimacy. Beauty — just for you.</p>
+        <p class="footer-addr">258 Washington Ave, Belleville, NJ 07109</p>
+      </div>
+      <div class="footer-nav">
+        <h4>Studio</h4>
+        <ul>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-nav">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#services">Makeup Application</a></li>
+          <li><a href="#services">Bridal Makeup</a></li>
+          <li><a href="#services">Lash Extensions</a></li>
+          <li><a href="#services">Facial Treatment</a></li>
+        </ul>
+      </div>
+      <div class="footer-contact">
+        <h4>Book Now</h4>
+        <a href="tel:+13476644742" class="footer-phone">+1 (347) 664-4742</a>
+        <a href="sms:+13476644742" class="btn btn-primary footer-btn">Book Appointment</a>
+        <p class="footer-hours">By Appointment Only</p>
+      </div>
+    </div>
+    <div class="footer-bottom container">
+      <p>&copy; 2026 Emros Studio. All rights reserved.</p>
+      <p class="footer-credit">258 Washington Ave, Belleville, NJ 07109</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
